@@ -103,7 +103,7 @@ def run() -> ExperimentResult:
         axes=("cloudflare_workflow_first", "recovery"),
         hypothesis=(
             "Memoized completed steps avoid repeating local work after a crash; "
-            "permanent errors avoid retry and run registered compensation in reverse order."
+            "permanent errors skip retry and run registered compensation in reverse order."
         ),
         falsifier=(
             "A completed step executes twice after replay, a permanent error is retried, "
