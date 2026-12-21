@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/2020-12/schema",
+  "$id": "https://github.com/SuperInstance/vera-native/schema/lab-report.schema.json",
+  "title": "VERA Native local laboratory report",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "generated_at",
+    "scope",
+    "architecture_selected",
+    "cloudflare_deployment_observed",
+    "github_hosted_run_observed",
+    "overall_status",
+    "experiment_count",
+    "experiments"
+  ],
+  "properties": {
+    "schema_version": {"const": "vera-native.lab-report.v1"},
+    "generated_at": {"type": "string", "format": "date-time"},
+    "scope": {"const": "local_laboratory"},
+    "architecture_selected": {"const": false},
+    "cloudflare_deployment_observed": {"const": false},
+    "github_hosted_run_observed": {"const": false},
+    "overall_status": {"enum": ["passed", "failed"]},
+    "experiment_count": {"type": "integer", "minimum": 1},
+    "experiments": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "experiment_id",
+          "hypothesis",
+          "falsifier",
+          "local_status",
+          "hosted_status",
+          "evidence_origin",
+          "observations",
+          "simulated",
+          "not_proven"
+        ],
+        "properties": {
+          "experiment_id": {"type": "string", "pattern": "^VN-[0-9]{2}$"},
+          "local_status": {"enum": ["passed", "failed"]},
+          "hosted_status": {"const": "not_run"},
+          "evidence_origin": {"type": "string"},
+          "hypothesis": {"type": "string", "minLength": 1},
+          "falsifier": {"type": "string", "minLength": 1},
+          "observations": {"type": "object"},
+          "simulated": {"type": "array", "items": {"type": "string"}},
+          "not_proven": {"type": "array", "items": {"type": "string", "minLength": 1}}
+        }
+      }
+    }
+  }
+}
