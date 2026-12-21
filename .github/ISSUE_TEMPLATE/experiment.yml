@@ -1,0 +1,62 @@
+name: Experiment proposal
+description: Explore an idea without silently selecting an architecture
+title: "[Lab]: "
+labels: []
+body:
+  - type: textarea
+    id: hypothesis
+    attributes:
+      label: Hypothesis
+      description: What narrow, observable claim should this experiment test?
+    validations:
+      required: true
+  - type: textarea
+    id: falsifier
+    attributes:
+      label: Falsifier
+      description: What result would refute or materially demote the hypothesis?
+    validations:
+      required: true
+  - type: textarea
+    id: candidates
+    attributes:
+      label: Candidates and design axes
+      description: Which incompatible candidates does this distinguish? Do not assume a winning stack.
+    validations:
+      required: true
+  - type: textarea
+    id: scenarios
+    attributes:
+      label: Scenarios and adverse cases
+      description: Include duplicates, restarts, stale state, partial failure, or missing coverage where relevant.
+    validations:
+      required: true
+  - type: dropdown
+    id: evidence
+    attributes:
+      label: Highest evidence currently available
+      options:
+        - UNMEASURED
+        - SYNTHETIC
+        - SIMULATED
+        - LOCAL_EXECUTION
+        - MODEL_JUDGED
+        - REPLAYED
+        - HOSTED_OBSERVED
+        - PHYSICALLY_OBSERVED
+    validations:
+      required: true
+  - type: textarea
+    id: boundary
+    attributes:
+      label: Claim boundary
+      description: What will remain unproven even if the local experiment passes?
+    validations:
+      required: true
+  - type: textarea
+    id: resources
+    attributes:
+      label: Proposed remote resources
+      description: Name any account mutations, credentials, deployments, cost, or cleanup requiring separate approval. Write "none" for a local-only probe.
+    validations:
+      required: true
