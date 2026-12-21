@@ -10,7 +10,7 @@ The question is larger than “which Cloudflare service should run VERA?” The 
 - **Production runtime:** no.
 - **Cloudflare resources created or deployed by this workspace:** no.
 - **Hosted GitHub result represented by `reports/local-latest.json`:** no; it is a local report.
-- **Current local evidence:** nine independent experiments and 32 tests pass.
+- **Current local evidence:** nine independent experiments and 33 tests pass.
 - **License:** not selected by this laboratory.
 
 The local models are useful for rejecting bad assumptions. They do not prove hosted service behavior, security isolation, durability under real failures, cost, or operational fitness. Every result names simulated boundaries and unproven claims.
