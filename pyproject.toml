@@ -1,0 +1,10 @@
+[project]
+name = "vera-native-lab"
+version = "0.1.0"
+description = "Independent experiments for a Cloudflare- and GitHub-native VERA"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.vera-native]
+architecture-selected = false
+production-runtime = false

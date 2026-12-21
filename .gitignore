@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+reports/local-run-*.json
+!reports/local-latest.json
+.env
+.env.*
+*.pem
+*.key
+node_modules/
+dist/
+.wrangler/
