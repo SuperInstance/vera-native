@@ -106,7 +106,7 @@ def run() -> ExperimentResult:
                 "unknown_origin": unknown.reason,
             },
         },
-        simulated=("Outcome-contract parsing and generated-verifier isolation boundary."),
+        simulated=("Outcome-contract parsing and generated-verifier isolation boundary",),
         not_proven=(
             "Dynamic Worker or Sandbox isolation, egress denial, resource limits, "
             "adversarial code safety, and semantic verification beyond arithmetic.",

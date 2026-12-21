@@ -108,7 +108,7 @@ def run() -> ExperimentResult:
             "rate_limit_preserved_prior_output": output_preserved,
             "complete_inventory_page_count": complete["page_count"],
         },
-        simulated=("GitHub pagination, API failures, and generated-atlas output storage."),
+        simulated=("GitHub pagination, API failures, and generated-atlas output storage",),
         not_proven=(
             "Real GitHub rate limits, link-header pagination, installation-token "
             "permissions, scheduled Actions concurrency, and organization-wide visibility.",

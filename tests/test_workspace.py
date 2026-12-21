@@ -4,6 +4,7 @@ import math
 import unittest
 
 from lab.canonical import canonical_bytes, digest
+from lab.result import ExperimentResult
 from lab.runner import EXPERIMENTS, build_report, safe_run
 from scripts.check_workspace import validate_report
 
@@ -34,6 +35,18 @@ class WorkspaceTests(unittest.TestCase):
 
     def test_canonical_digest_is_key_order_independent(self) -> None:
         self.assertEqual(digest({"a": 1, "b": 2}), digest({"b": 2, "a": 1}))
+
+    def test_result_rejects_bare_string_list_fields(self) -> None:
+        with self.assertRaises(TypeError):
+            ExperimentResult(
+                experiment_id="VN-99",
+                title="bad fixture",
+                axes=(),
+                hypothesis="test",
+                falsifier="test",
+                observations={},
+                simulated="not-a-tuple",
+            )
 
 
 if __name__ == "__main__":

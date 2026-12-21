@@ -115,7 +115,7 @@ def run() -> ExperimentResult:
             "permanent_attempt_count": permanent.attempts["accept"],
             "compensations": permanent.compensations,
         },
-        simulated=("Workflow durability, retry timer, crash boundary, and compensation storage."),
+        simulated=("Workflow durability, retry timer, crash boundary, and compensation storage",),
         not_proven=(
             "Cloudflare Workflows serialization constraints, actual retry configuration, "
             "instance limits, and atomicity of external compensation.",

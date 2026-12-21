@@ -21,6 +21,11 @@ class ExperimentResult:
     hosted_status: str = "not_run"
     details: dict[str, Any] = field(default_factory=dict)
 
+    def __post_init__(self) -> None:
+        for field_name in ("axes", "simulated", "not_proven"):
+            if isinstance(getattr(self, field_name), str):
+                raise TypeError(f"{field_name} must be a tuple, not a bare string")
+
     def as_dict(self) -> dict[str, Any]:
         return {
             "experiment_id": self.experiment_id,

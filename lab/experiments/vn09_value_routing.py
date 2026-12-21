@@ -124,7 +124,7 @@ def run() -> ExperimentResult:
             "propensity_sum": sum(explored.propensities.values()),
             "no_feasible_plan_fails_closed": no_feasible,
         },
-        simulated=("Plan offers, expected values, costs, risk estimates, and random draw."),
+        simulated=("Plan offers, expected values, costs, risk estimates, and random draw",),
         not_proven=(
             "Calibration of cost/value/risk, hosted model prices, exploration safety "
             "outside the model, and cross-instrument statistical comparability.",

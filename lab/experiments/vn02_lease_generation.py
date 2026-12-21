@@ -117,7 +117,7 @@ def run() -> ExperimentResult:
             "committed_sequences": [sequence, after_restart],
             "fencing_tokens": [token_a, token_b, token_c],
         },
-        simulated=("Durable Object storage, eviction, clock, and scheduling interleavings."),
+        simulated=("Durable Object storage, eviction, clock, and scheduling interleavings",),
         not_proven=(
             "Actual Durable Object placement, storage latency, alarm behavior, clock "
             "skew, and deployment-version interactions.",

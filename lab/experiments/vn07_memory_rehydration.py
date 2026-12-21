@@ -130,7 +130,7 @@ def run() -> ExperimentResult:
             "cold_start_matches": cold_old == after_lens_change and cold_new == after_retraction,
             "active_beliefs_at_end": 0,
         },
-        simulated=("Durable SQL storage and a model-generated self-model."),
+        simulated=("Durable SQL storage and a model-generated self-model",),
         not_proven=(
             "Durable Object SQL migrations, concurrent writers, semantic belief extraction, "
             "large-log compaction, and git/event-log anchor reconciliation.",

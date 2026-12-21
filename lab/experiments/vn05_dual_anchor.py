@@ -123,7 +123,7 @@ def run() -> ExperimentResult:
             "wrong_root_detected": wrong_root_detected,
             "real_local_git_commit_created": True,
         },
-        simulated=("R2 object persistence and remote GitHub anchor storage."),
+        simulated=("R2 object persistence and remote GitHub anchor storage",),
         not_proven=(
             "R2 retention/immutability policy, GitHub branch protection, independent "
             "signer authentication, cross-service atomicity, and disaster recovery.",
